@@ -16,3 +16,22 @@ PromptCraft helps college students write clear, well-structured prompts for AI c
 - JavaScript (vanilla)
 
 ## Project Structure
+promptcraft/
+├── index.html
+├── style.css
+└── script.js
+
+
+
+## How to Use
+1. Download or clone this repository.
+2. Open `index.html` in your browser.
+3. Fill in the Role and Task (the other fields are optional).
+4. Click **Generate prompt**, then **Copy prompt**.
+5. Paste it into any AI tool.
+
+## Sample Output
+
+
+## Author
+SURIYA PRASANTH
