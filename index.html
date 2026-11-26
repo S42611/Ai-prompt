@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PromptCraft – AI Prompt Generator for Students</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>PromptCraft</h1>
+    <p>Fill in the five parts below and get a clear, well-structured prompt for any AI chatbot.</p>
+  </header>
+
+  <main class="layout">
+
+    <!-- LEFT: input form -->
+    <section class="card" aria-labelledby="form-title">
+      <div class="card-top">
+        <h2 id="form-title">Build your prompt</h2>
+        <button type="button" id="sampleBtn" class="btn btn-ghost">Load sample</button>
+      </div>
+
+      <label for="role">Role
+        <span class="hint">Who should the AI act as?</span>
+      </label>
+      <input type="text" id="role" placeholder="e.g. a patient computer science tutor">
+
+      <label for="task">Task
+        <span class="hint">What do you want it to do?</span>
+      </label>
+      <textarea id="task" rows="3" placeholder="e.g. Explain how recursion works"></textarea>
+
+      <label for="context">Context
+        <span class="hint">Background that helps the AI understand you</span>
+      </label>
+      <textarea id="context" rows="3" placeholder="e.g. I am a first-year student with basic Python knowledge"></textarea>
+
+      <label for="constraints">Constraints
+        <span class="hint">Limits, rules or things to avoid</span>
+      </label>
+      <textarea id="constraints" rows="2" placeholder="e.g. Keep it under 200 words and avoid jargon"></textarea>
+
+      <label for="format">Output format
+        <span class="hint">How should the answer look?</span>
+      </label>
+      <input type="text" id="format" placeholder="e.g. Short explanation followed by a code example">
+
+      <p id="error" class="error" role="alert"></p>
+
+      <div class="actions">
+        <button type="button" id="generateBtn" class="btn btn-primary">Generate prompt</button>
+        <button type="button" id="clearBtn" class="btn btn-ghost">Clear</button>
+      </div>
+    </section>
+
+    <!-- RIGHT: output -->
+    <section class="card output-card" aria-labelledby="output-title">
+      <div class="card-top">
+        <h2 id="output-title">Your prompt</h2>
+        <button type="button" id="copyBtn" class="btn btn-ghost">Copy prompt</button>
+      </div>
+
+      <div id="output" class="output empty">Your generated prompt will appear here.</div>
+
+      <div class="tip">
+        <strong>Tip:</strong> After pasting it into an AI tool, follow up with
+        “Make it simpler” or “Give me another example” to refine the answer.
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">Built with plain HTML, CSS and JavaScript. Nothing you type leaves your browser.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
